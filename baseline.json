@@ -9,6 +9,6 @@
     "outside": "002e9d960c96ce34288d0618425c2407802df5b460b5e5d3bbd4886cd300d7bf",
     "checker": "fe454da7c13e216aabf73ed0ba3abbecd81e3eefe7cbc7363cd21bdaf854e1a6"
   },
-  "set_at": "2026-12-04T00:15:11.085Z",
-  "reason": "Checker only: site page names added in #606 are read as page names; last full test 2026-11-23"
+  "set_at": "2026-12-04T00:23:14.669Z",
+  "reason": "Checker: site page names added in #606 are read as page names. Site: IBEX news ingest (public posts, records no visitor), not yet in a full test. Last full test 2026-11-23"
 }
