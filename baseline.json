@@ -1,14 +1,14 @@
 {
-  "date": "2026-11-23",
-  "fingerprint": "511fff99ba6e1d42d97582694c79258de2b8f2255c27aa9b7e7e778fb26f4073",
+  "date": "2026-12-06",
+  "fingerprint": "df786f359557226a54165d805dc010fb6a613a55c713fc6122e7f0c9fbd23aff",
   "components": {
-    "site": "bd57c4308a643c72b9adc6c8aef148e487fd8c15fd98e304a5e7629212bca9d4",
-    "worker": "3d84bd8b5e1a0172fa3028d4d3bcb84d8c1bf7327c02ea8d686504f9b40c1576",
-    "backend": "d82d48395fa2c375350f07afb3e41d0e740413fdbe8ccf38e895501cc965392a",
-    "server_config": "0c92ad02dd17eb9732eb7555f1bed6452b74e27b624842fc489830e66ba1db43",
+    "site": "c2b37c790f966ae6a359e05786256abf8f996581183b979f3d9c7931c748e9db",
+    "worker": "57325c1c77ddd68505e6a3811e8d4e74d67d9b016af610cd010397dcdef19b61",
+    "backend": "8f21c47230a4c3ac4c020db1fa6f86ecbe51cc4dc36028c2ff401ca47c72cc4e",
+    "server_config": "2f1b8bfa7ee3be6ff8f0eccc560e61034a819acbc54bdbb472a584e5f98a23ba",
     "outside": "002e9d960c96ce34288d0618425c2407802df5b460b5e5d3bbd4886cd300d7bf",
     "checker": "fe454da7c13e216aabf73ed0ba3abbecd81e3eefe7cbc7363cd21bdaf854e1a6"
   },
-  "set_at": "2026-12-04T00:23:14.669Z",
-  "reason": "Checker: site page names added in #606 are read as page names. Site: IBEX news ingest (public posts, records no visitor), not yet in a full test. Last full test 2026-11-23"
+  "set_at": "2026-12-06T11:45:08.867Z",
+  "reason": "Full test 2026-12-06: site #626 #631 #632 #633, Cloudflare site log declared as processor"
 }
