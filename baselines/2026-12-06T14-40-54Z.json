@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-06",
+  "fingerprint": "df786f359557226a54165d805dc010fb6a613a55c713fc6122e7f0c9fbd23aff",
+  "components": {
+    "site": "c2b37c790f966ae6a359e05786256abf8f996581183b979f3d9c7931c748e9db",
+    "worker": "57325c1c77ddd68505e6a3811e8d4e74d67d9b016af610cd010397dcdef19b61",
+    "backend": "8f21c47230a4c3ac4c020db1fa6f86ecbe51cc4dc36028c2ff401ca47c72cc4e",
+    "server_config": "2f1b8bfa7ee3be6ff8f0eccc560e61034a819acbc54bdbb472a584e5f98a23ba",
+    "outside": "002e9d960c96ce34288d0618425c2407802df5b460b5e5d3bbd4886cd300d7bf",
+    "checker": "fe454da7c13e216aabf73ed0ba3abbecd81e3eefe7cbc7363cd21bdaf854e1a6"
+  },
+  "set_at": "2026-12-06T14:40:54.007Z",
+  "reason": "Full test 2026-12-06: site #626 #631 #632 #633, Cloudflare site log declared as processor"
+}
