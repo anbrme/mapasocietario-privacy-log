@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08",
+  "fingerprint": "6e59efc8dcdd76c9f4dfb4fa046e7e51e2e197fdbbee359607482fd7ac601b1e",
+  "components": {
+    "site": "1f8fd6661521dc52cbb6995f7c440e8a9e739f97be02ab43c1aa148559df545d",
+    "worker": "57325c1c77ddd68505e6a3811e8d4e74d67d9b016af610cd010397dcdef19b61",
+    "backend": "16af7b2da438c14319b75a2b4265f17f1fbc054ceea7732c445e260c6aa78147",
+    "server_config": "2f1b8bfa7ee3be6ff8f0eccc560e61034a819acbc54bdbb472a584e5f98a23ba",
+    "outside": "002e9d960c96ce34288d0618425c2407802df5b460b5e5d3bbd4886cd300d7bf",
+    "checker": "fe454da7c13e216aabf73ed0ba3abbecd81e3eefe7cbc7363cd21bdaf854e1a6"
+  },
+  "set_at": "2026-12-08T23:04:27.079Z",
+  "reason": "Full test of 2026-12-08 after the backend and site changes of 7 and 8 December, including a Historia story with public sources"
+}
