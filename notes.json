@@ -1,9 +1,9 @@
 {
   "notes": [
     {
-      "date": "2026-12-09",
-      "es": "Hallazgos de una prueba interna nuestra, no de visitantes. El 7-12-2026 probamos la búsqueda en fuentes públicas del modo Historia; una tarea en segundo plano escribió en el registro del servidor las direcciones de resultados web descartados, que nombran empresas. El servicio escribe cada línea en dos ficheros, por eso cuentan dos veces. Ninguna línea contiene cuenta, usuario ni IP. Corregido el __-12-2026: esas tareas pasan ahora por el mismo filtro que el resto de peticiones.",
-      "en": "Findings from our own internal test, not from visitors. On 7 Dec 2026 we tested the public-source search in Story mode; a background task wrote the addresses of discarded web results, which name companies, to the server log. The service writes each line to two files, so each counts twice. No line contains an account, user or IP. Fixed on __ Dec 2026: those tasks now go through the same filter as every other request."
+      "date": "2026-12-08",
+      "es": "Hallazgos de una prueba interna nuestra, no de visitantes. El 7-12-2026 probamos la búsqueda en fuentes públicas del modo Historia; una tarea en segundo plano escribió en el registro del servidor las direcciones de resultados web descartados, que nombran empresas. El servicio escribe cada línea en dos ficheros, por eso cuentan dos veces. Ninguna línea contiene cuenta, usuario ni IP. Corregido el 8-12-2026: esas tareas pasan ahora por el mismo filtro que el resto de peticiones.",
+      "en": "Findings from our own internal test, not from visitors. On 7 Dec 2026 we tested the public-source search in Story mode; a background task wrote the addresses of discarded web results, which name companies, to the server log. The service writes each line to two files, so each counts twice. No line contains an account, user or IP. Fixed on 8 Dec 2026: those tasks now go through the same filter as every other request."
     }
   ]
 }
