@@ -4,6 +4,11 @@
       "date": "2026-12-08",
       "es": "Hallazgos de una prueba interna nuestra, no de visitantes. El 7-12-2026 probamos la búsqueda en fuentes públicas del modo Historia; una tarea en segundo plano escribió en el registro del servidor las direcciones de resultados web descartados, que nombran empresas. El servicio escribe cada línea en dos ficheros, por eso cuentan dos veces. Ninguna línea contiene cuenta, usuario ni IP. Corregido el 8-12-2026: esas tareas pasan ahora por el mismo filtro que el resto de peticiones.",
       "en": "Findings from our own internal test, not from visitors. On 7 Dec 2026 we tested the public-source search in Story mode; a background task wrote the addresses of discarded web results, which name companies, to the server log. The service writes each line to two files, so each counts twice. No line contains an account, user or IP. Fixed on 8 Dec 2026: those tasks now go through the same filter as every other request."
+    },
+    {
+      "date": "2026-12-18",
+      "es": "Los 2 hallazgos de nuestros sistemas son una falsa alarma. El 18-12-2026 a las 06:35 UTC alguien pidió una dirección que no existe en nuestro servicio, /bormes/v3/companies/search, y la revisión tomó su última palabra, «search», por el nombre de una empresa. El servicio escribe cada línea en dos ficheros, por eso cuenta dos veces. La línea no contiene ninguna empresa, persona, cuenta ni IP. Esta nota no se refiere al recuento de Cloudflare, que va aparte.",
+      "en": "The 2 findings in our systems are a false alarm. On 18 Dec 2026 at 06:35 UTC someone requested an address that does not exist in our service, /bormes/v3/companies/search, and the review took its last word, “search”, for a company name. The service writes each line to two files, so it counts twice. The line contains no company, person, account or IP. This note does not cover the Cloudflare count, which is separate."
     }
   ]
 }
