@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-23",
+  "fingerprint": "680270e886df3a2bc028d6156cad1ade1ee3fb425c5602f15afac9a30c50016b",
+  "components": {
+    "site": "8cd503a5e877204d0d6ae329d42d88ef9716388a631dfee7bcf7e230908d72b5",
+    "worker": "39ba7386fd8cc2f3e4d986ccd41257f0a27eba3ed2dd8c0aae96dc2db6903157",
+    "backend": "9c39215901707d455bbf6d82f7d90884cc6e5b15df476b8f92699399856b0da2",
+    "server_config": "2f1b8bfa7ee3be6ff8f0eccc560e61034a819acbc54bdbb472a584e5f98a23ba",
+    "outside": "002e9d960c96ce34288d0618425c2407802df5b460b5e5d3bbd4886cd300d7bf",
+    "checker": "dcd2693c6b09818df217aa8a8176aed9a5e443fc3debcde4ef639bd9a67bc570"
+  },
+  "set_at": "2026-12-23T22:09:43.007Z",
+  "reason": "Full test of 2026-12-23 after the site, server and connector changes since 8 December, with a ChatGPT question and a Historia story. The checker ignores a bare company-search address (PR 730)"
+}
