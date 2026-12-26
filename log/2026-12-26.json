@@ -1,0 +1,197 @@
+{
+  "date": "2026-12-26",
+  "run_at": "2026-12-26T06:10:00.671Z",
+  "fingerprint": "8765b10af04192e14064285736d16ffcdeffa89b4cc41414b2d9742dd319af69",
+  "components": {
+    "site": {
+      "sha": "395de6e751e77baee036c2078c8360eb09779fcf",
+      "hash": "50c3c01ad5cca4e058991f9ddf1eeece06f61b595fb81c95616414223152aeaf",
+      "lines": 326
+    },
+    "worker": {
+      "versions": {
+        "api-proxy": [
+          "6832489a-1505-4e4c-9b7b-5194bb6021f2"
+        ],
+        "borme-mcp": [
+          "ec9ec6cb-7e4c-4a29-a204-c287982b3559"
+        ],
+        "stripe-handler": [
+          "455e28d2-e316-4088-ae98-cd9c10e3be4a"
+        ]
+      },
+      "hash": "39ba7386fd8cc2f3e4d986ccd41257f0a27eba3ed2dd8c0aae96dc2db6903157",
+      "lines": 201
+    },
+    "backend": {
+      "head": "8d89d87b0ac965e8da1b630794f3e39850e7ccfc",
+      "files": 279,
+      "untracked": 9,
+      "hash": "9bd715d1bba8ef42ab82c26167f4c025685cada2f10e151e8f48680a7d40ac3e",
+      "lines": 3621
+    },
+    "server_config": {
+      "hash": "2f1b8bfa7ee3be6ff8f0eccc560e61034a819acbc54bdbb472a584e5f98a23ba",
+      "lines": 377
+    },
+    "outside": {
+      "hash": "002e9d960c96ce34288d0618425c2407802df5b460b5e5d3bbd4886cd300d7bf",
+      "lines": 6
+    },
+    "checker": {
+      "bytes": 128621,
+      "hash": "dcd2693c6b09818df217aa8a8176aed9a5e443fc3debcde4ef639bd9a67bc570"
+    }
+  },
+  "baseline_test": {
+    "date": "2026-12-23",
+    "fingerprint": "680270e886df3a2bc028d6156cad1ade1ee3fb425c5602f15afac9a30c50016b"
+  },
+  "unchanged": false,
+  "changed": [
+    "backend",
+    "site"
+  ],
+  "removed_only": [],
+  "review": {
+    "stores": {
+      "cloudflare:ncdata.eu": {
+        "read": true,
+        "findings": 0,
+        "early_hints": 0,
+        "neutral": 0,
+        "refused": 0,
+        "sampled": true,
+        "truncated": false
+      },
+      "ae:site_events": {
+        "read": true,
+        "findings": 0,
+        "truncated": false
+      },
+      "ga4": {
+        "read": true,
+        "findings": 0,
+        "truncated": false,
+        "delay_h": 24
+      },
+      "server:/home/alex/bormes/logs/gunicorn_access.log*": {
+        "read": true,
+        "files": 8,
+        "findings": 0,
+        "untimed": 1059517
+      },
+      "server:/home/alex/bormes/logs/gunicorn_error.log*": {
+        "read": true,
+        "files": 8,
+        "findings": 0
+      },
+      "server:/home/alex/bormes/logs/borme_search.log*": {
+        "read": true,
+        "files": 8,
+        "findings": 0
+      },
+      "server:/var/log/borme/borme_search.out*": {
+        "read": true,
+        "files": 15,
+        "findings": 0
+      },
+      "server:/var/log/borme/borme_search.err*": {
+        "read": true,
+        "files": 15,
+        "findings": 0,
+        "untimed": 23
+      },
+      "server:/var/log/boe/boe_search.out*": {
+        "read": true,
+        "files": 8,
+        "findings": 0,
+        "untimed": 2
+      },
+      "server:/var/log/boe/boe_search.err*": {
+        "read": true,
+        "files": 8,
+        "findings": 0,
+        "untimed": 2
+      },
+      "server:/var/log/boe/*.log*": {
+        "read": true,
+        "files": 2,
+        "findings": 0
+      },
+      "server:/var/log/nginx/access.log*": {
+        "read": true,
+        "files": 15,
+        "findings": 0
+      },
+      "server:/var/log/nginx/error.log*": {
+        "read": true,
+        "files": 15,
+        "findings": 0,
+        "untimed": 6
+      },
+      "server:/var/log/nginx/mapasocietario/access.log*": {
+        "read": true,
+        "files": 8,
+        "findings": 0
+      },
+      "server:/var/log/nginx/mapasocietario/refusals.log*": {
+        "read": true,
+        "files": 8,
+        "findings": 0
+      },
+      "server:/var/log/nginx/mapasocietario-passes/passes.log*": {
+        "read": true,
+        "files": 2,
+        "findings": 0
+      },
+      "server:/var/log/nginx/mapasocietario_access.log*": {
+        "read": true,
+        "files": 0,
+        "findings": 0
+      },
+      "server:/var/log/nginx/mapasocietario_error.log*": {
+        "read": true,
+        "files": 15,
+        "findings": 0
+      },
+      "server:/var/log/nginx/rag/access.log*": {
+        "read": true,
+        "files": 8,
+        "findings": 0
+      },
+      "server:/var/log/nginx/rag_access.log*": {
+        "read": true,
+        "files": 0,
+        "findings": 0
+      },
+      "server:/var/log/nginx/rag_error.log*": {
+        "read": true,
+        "files": 1,
+        "findings": 0
+      },
+      "server:/var/log/nginx/borme-enumeration.log*": {
+        "read": true,
+        "files": 9,
+        "findings": 0
+      },
+      "server:/var/log/postgresql/postgresql-16-main.log*": {
+        "read": true,
+        "files": 11,
+        "findings": 0
+      },
+      "server:/var/log/elasticsearch/*_index_search_slowlog*": {
+        "read": true,
+        "files": 3,
+        "findings": 0
+      }
+    }
+  },
+  "hourly": {
+    "date": "2026-12-25",
+    "lines": 24,
+    "last_hash": "8facc96a965ab563a5878af359cb89c74ac9e8e2e340fb86e7b82fe5cff5555a"
+  },
+  "prev_hash": "5974dfe8b5b30a3f24d23cbd5506d03f7f578149edff2983ae438302c0a2c22d",
+  "entry_hash": "7dac4598e23cd917de18abece381a1ff05471fb1c43aefbeb58c8233c87774f1"
+}
